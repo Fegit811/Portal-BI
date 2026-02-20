@@ -1,0 +1,153 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #111;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.title {
+  margin: 0 0 18px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 12px;
+  border: 1px solid #d7dde3;
+  border-radius: 10px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #9aa8b6;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.btn-primary {
+  background: #111;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #e9eef3;
+  color: #111;
+}
+
+.helper {
+  min-height: 18px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  opacity: 0.8;
+  text-align: center;
+}
+
+.card-wide {
+  max-width: 920px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin: 6px 0 14px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow: auto;
+  border: 1px solid #e6ebf0;
+  border-radius: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.table th, .table td {
+  padding: 12px;
+  border-bottom: 1px solid #eef2f6;
+  text-align: left;
+  font-size: 14px;
+}
+
+.table thead th {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.col-check {
+  width: 46px;
+  text-align: center;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.status-liberado {
+  background: #e7f7ee;
+  color: #137a3a;
+  border: 1px solid #bfe9cf;
+}
+
+.status-pendente {
+  background: #fff3cd;
+  color: #8a6d00;
+  border: 1px solid #ffe39a;
+}
+
+.empty {
+  text-align: center;
+  padding: 18px;
+  opacity: 0.8;
+}

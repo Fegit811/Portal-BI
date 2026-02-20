@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar - Portal BI Ortho Pauher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="card">
+      <h1 class="title">Cadastrar</h1>
+
+      <form class="form" id="cadastroForm">
+        <label class="label" for="email">E-mail</label>
+        <input class="input" type="email" id="email" name="email" placeholder="seuemail@empresa.com" required />
+
+        <label class="label" for="senha">Senha</label>
+        <input class="input" type="password" id="senha" name="senha" placeholder="••••••••" required />
+
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Salvar</button>
+          <button class="btn btn-secondary" type="reset">Limpar</button>
+        </div>
+
+        <p class="helper" id="msg"></p>
+
+        <div class="actions" style="margin-top: 10px;">
+          <button class="btn btn-secondary" type="button" id="btnVoltar">Voltar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="cadastro.js"></script>
+</body>
+</html>

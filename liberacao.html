@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liberação de acesso - Portal BI Ortho Pauher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="card card-wide">
+      <h1 class="title">Liberação de acesso</h1>
+
+      <div class="toolbar">
+        <button class="btn btn-primary" id="btnLiberar" type="button">Liberar</button>
+        <button class="btn btn-secondary" id="btnExcluir" type="button">Excluir</button>
+        <button class="btn btn-secondary" id="btnAlterar" type="button">Alterar</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="table" id="tabelaUsuarios">
+          <thead>
+            <tr>
+              <th class="col-check"></th>
+              <th>E-mail</th>
+              <th>Senha</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyUsuarios">
+            <!-- preenchido via JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <p class="helper" id="msg"></p>
+    </section>
+  </main>
+
+  <script src="liberacao.js"></script>
+</body>
+</html>
